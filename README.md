@@ -1,6 +1,19 @@
 # FinMind — AI-Powered Budget & Bill Tracking
 
-FinMind helps users control spending, track bills, and get smart financial insights. Built for free-tier friendly deployment with scalable architecture.
+Most people don''t need another budgeting app. They need something that watches
+their money while they live their life — that notices when a bill is due before
+the late fee hits, that spots the subscription they forgot to cancel, that tells
+them whether they can afford the weekend trip without opening a spreadsheet.
+
+FinMind is an AI-powered finance tracker that does the watching for you. It
+connects to your accounts, tracks your bills, categorizes your spending, and
+delivers insights through the channels you already use — WhatsApp, email, or
+the web dashboard. It was built to run on free-tier infrastructure so the tool
+itself never becomes another bill to pay.
+
+It exists because financial clarity shouldn't require financial software expertise.
+The AI handles the categorization, the anomaly detection, and the reminders.
+You handle the living.
 
 ## System Architecture
 
